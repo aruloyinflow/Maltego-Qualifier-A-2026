@@ -14,6 +14,9 @@ window, for example flag{8:00_9:00}.
 
 Flag format: The flag is a time window made of a start and an end time, joined by an underscore.
 For example, if the answer is around 8:00 AM to 9:00 AM, the flag is flag{8:00_9:00}.
+
+
+
 ![The challenge page.](figure-1.png)
 
 *The challenge page.*
@@ -35,8 +38,7 @@ I did not know a method for determining the exact time, so I tested time windows
 submission was 10:00–11:00, which was not accepted. My second, 11:00–12:00, was correct.
 
 ## Getting the Flag
-Flag:
-flag{11:00_12:00}
+Flag:```flag{11:00_12:00}```
 
 ## Takeaways
 • Post-solve check: Mechelen holds its market every Saturday morning from 8:00
