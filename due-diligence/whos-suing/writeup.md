@@ -47,8 +47,7 @@ damages. The plaintiff is ELAINE ROSA GAMA CAMPOI MEI.
 ## Getting the Flag
 Submitting the plaintiff’s full name gave the flag.
 
-Flag:
-flag{ELAINE ROSA GAMA CAMPOI MEI}
+Flag:```flag{ELAINE ROSA GAMA CAMPOI MEI}```
 
 ## Takeaways
 • Company registries link people to businesses and give the next search term.
