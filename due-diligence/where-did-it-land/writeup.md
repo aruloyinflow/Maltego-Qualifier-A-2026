@@ -48,8 +48,7 @@ Toronto on its way into Toronto Pearson International Airport (YYZ).
 ## Getting the Flag
 The airport code for Toronto Pearson is YYZ.
 
-Flag:
-flag{YYZ}
+Flag:```flag{YYZ}```
 
 ## Takeaways
 • The registration is the key pivot: once found, the aircraft’s history can be traced.
