@@ -44,8 +44,7 @@ same picture, posted two years earlier by Martina Simon.
 ## Getting the Flag
 Writing the contributor’s name in the required format gave the flag.
 
-Flag:
-flag{Martina_Simon}
+Flag:```flag{Martina_Simon}```
 
 ## Takeaways
 • Identify the place first, then search its user-uploaded photos.
