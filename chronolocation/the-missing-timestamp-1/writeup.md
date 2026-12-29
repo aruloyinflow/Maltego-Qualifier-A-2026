@@ -14,6 +14,8 @@ as architecture, terrain, vegetation, roads and landmarks. The required coordina
 
 Flag format: The required coordinate format is 1.234, 2.234, that is, latitude and longitude to three
 decimal places. In the flag the two values are joined by an underscore: flag{1.234_2.234}.
+
+
 ![The challenge page and the provided photograph.](figure-1.png)
 
 *The challenge page and the provided photograph.*
@@ -62,8 +64,7 @@ black iron hinges, at number 2.
 From Google Maps I took the coordinates of the spot: 51.02810464154641, 4.47924223185028.
 Rounding both to three decimal places gave 51.028, 4.479.
 
-Flag:
-flag{51.028_4.479}
+Flag: ```flag{51.028_4.479}```
 
 ## Takeaways
 • Reverse image search is a quick first step when a photo has a distinctive monument.
