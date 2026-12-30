@@ -39,23 +39,27 @@ Tools used: Google reverse image search, Google Earth, Google Maps (Street View)
 ## Methodology
 I started with a reverse image search of the photograph. It pointed to Schoenmarkt square in
 Mechelen, Belgium, and linked to a Schoenmarkt live cam showing the same monument.
+
 ![Reverse image search identifying Schoenmarkt, Mechelen (red boxes).](figure-2.png)
 
 *Reverse image search identifying Schoenmarkt, Mechelen (red boxes).*
 
 A clearer frame of the view shows the statue monument (circled) and the target doorway (boxed) in
 more detail.
+
 ![The statue monument (red circle) and the marked door (red box).](figure-3.png)
 
 *The statue monument (red circle) and the marked door (red box).*
 
 Next, I searched for the square and explored the area from above, then entered Street View.
+
 ![Schoenmarkt (red circle) in Google Earth, next to Grote Markt.](figure-4.png)
 
 *Schoenmarkt (red circle) in Google Earth, next to Grote Markt.*
 
 In Street View I located the specific door marked in the photograph: a pale yellow double door with
 black iron hinges, at number 2.
+
 ![The matching door (red box) and house number (red circle) in Street View.](figure-5.png)
 
 *The matching door (red box) and house number (red circle) in Street View.*
