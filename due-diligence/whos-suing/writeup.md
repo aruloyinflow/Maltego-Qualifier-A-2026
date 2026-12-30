@@ -29,6 +29,8 @@ Tools used: OpenCorporates, Google dorking, translation.
 ## Methodology
 I searched for Norberto Baesso Hilario on OpenCorporates, which showed that he is a managing
 partner of KOPSCH CONFECCOES EIRELI in Brazil.
+
+
 ![OpenCorporates officer search linking the director to KOPSCH.](figure-1.png)
 
 *OpenCorporates officer search linking the director to KOPSCH.*
@@ -40,6 +42,8 @@ English.
 The notice concerns case 1009449-49.2023.8.26.0554 at the 4th Civil Court of Santo André, São
 Paulo. The action, filed on 19/04/2023, asks for a declaration that a debt does not exist, plus moral
 damages. The plaintiff is ELAINE ROSA GAMA CAMPOI MEI.
+
+
 ![The court notice, with the company and plaintiff boxed (cropped; email addresses blurred).](figure-2.png)
 
 *The court notice, with the company and plaintiff boxed (cropped; email addresses blurred).*
