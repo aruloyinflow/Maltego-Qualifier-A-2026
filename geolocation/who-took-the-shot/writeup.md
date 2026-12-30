@@ -12,6 +12,8 @@ suspect’s movements. The same image may have been uploaded publicly to Google 
 task is to find the name of the user who uploaded it, in the format flag{first_last}.
 Flag format: The flag takes the form flag{first_last}: the contributor’s first and last names, joined by
 an underscore.
+
+
 ![The challenge page, with the question boxed in red.](figure-1.png)
 
 *The challenge page, with the question boxed in red.*
@@ -27,6 +29,8 @@ building.
 • Surroundings: a grass pasture with grazing cattle and a forest behind.
 
 • Season: orange and bare trees suggest autumn.
+
+
 ![The challenge photograph, with the ruin boxed in red.](figure-2.png)
 
 *The challenge photograph, with the ruin boxed in red.*
@@ -36,7 +40,9 @@ Tools used: Reverse image search, Google Maps.
 ## Methodology
 A reverse image search identified the location as Kirchenruine Malliehagen (a church ruin). I
 searched that name on Google Maps, looked through the uploaded photos and found the exact
-same picture, posted two years earlier by Martina Simon.
+same picture, posted two years earlier by **Martina Simon.**
+
+
 ![The matching Google Maps photo and contributor name (profile picture blurred).](figure-3.png)
 
 *The matching Google Maps photo and contributor name (profile picture blurred).*
